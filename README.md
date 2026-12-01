@@ -22,7 +22,7 @@ Agents that trace vulnerability paths across entire repositories, call program-a
 <table>
 <tr><td align="right" width="28%"><b>Agentic AI</b></td><td align="left">Multi-agent LLM systems that plan, call tools, and cross-check each other's findings.</td></tr>
 <tr><td align="right" width="28%"><b>Code intelligence</b></td><td align="left">Static and dynamic program analysis, code graphs, and vulnerability-path traversal across whole repositories.</td></tr>
-<tr><td align="right" width="28%"><b>Post-training</b></td><td align="left">Verified data for RL, SFT, and RFT: agent traces turned into reliable training signal.</td></tr>
+<tr><td align="right" width="28%"><b>Post-training</b></td><td align="left">Verified data for post-training LLMs with RL, SFT, and RFT.</td></tr>
 <tr><td align="right" width="28%"><b>Software security</b></td><td align="left">Vulnerability detection and repair with LLMs, evaluated rigorously.</td></tr>
 </table>
 
